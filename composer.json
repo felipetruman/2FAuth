@@ -23,7 +23,7 @@
         "chillerlan/php-qrcode": "^4.3",
         "doctormckay/steam-totp": "^1.0",
         "doctrine/dbal": "^3.4",
-        "google/protobuf": "^3.21",
+        "google/protobuf": "^4.33",
         "guzzlehttp/guzzle": "^7.2",
         "jackiedo/dotenv-editor": "^2.1",
         "khanamiryan/qrcode-detector-decoder": "^2.0.2",
